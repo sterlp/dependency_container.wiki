@@ -1,4 +1,4 @@
-
+```dart
 Future<void> main() async {
   await SentryFlutter.init(
         (options) {
@@ -43,3 +43,4 @@ class MyApp extends StatelessWidget {
     );
   }
 }
+```
