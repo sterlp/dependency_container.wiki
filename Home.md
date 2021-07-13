@@ -9,8 +9,8 @@
 Most examples assume that a config function is available, which places all services into the container and inits the required infrastructure like:
 
 ```dart
-/// Build the app config passing SharedPreferences to be able to mock
-/// them.
+/// Build the app config passing SharedPreferences 
+/// to be able to mock it later in the test.
 Future<AppContainer> buildContext([Future<SharedPreferences>?  pref]) async {
   pref ??= SharedPreferences.getInstance();
   final f = await pref;
